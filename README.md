@@ -11,10 +11,10 @@ The rest of the site (navigation, login, favorites, save & share, ads) is out of
 ## Answers
 
 1. **Technology stacks I work with**
-   _TODO (Kemelbek): fill in._
+
 
 2. **Years of testing experience**
-   _TODO (Kemelbek): fill in._
+
 
 3. **QA / testing challenge:** see the deliverables below.
 
