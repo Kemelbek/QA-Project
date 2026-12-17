@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Random Date Generator">
+    <test name="All tests">
+        <classes>
+            <class name="tests.CountTest"/>
+            <class name="tests.DateRangeTest"/>
+            <class name="tests.FormatTest"/>
+            <class name="tests.CustomFormatTest"/>
+            <class name="tests.InvalidInputTest"/>
+        </classes>
+    </test>
+</suite>
