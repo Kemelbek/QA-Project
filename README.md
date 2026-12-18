@@ -7,8 +7,17 @@ Tested page: https://codebeautify.org/generate-random-date (only the date genera
 ## Answers
 
 1. Technology stacks I work with:
+   - Languages: Java
+   - UI automation: Selenium WebDriver, Page Object Model (PageFactory)
+   - Test frameworks: TestNG (assertions, DataProvider, suites), JUnit
+   - BDD: Cucumber (Gherkin feature files, step definitions, hooks, Scenario Outline)
+   - API testing: Rest Assured, Postman, JSON (Jackson, POJOs, Lombok)
+   - Build and tools: Maven, IntelliJ IDEA, Git/GitHub
+   - Manual testing: test cases, bug reports, exploratory, regression and smoke testing
 
 2. Years of testing experience:
+   About 1 year: QA automation training at Techtorial (Java, Selenium, Cucumber, API testing),
+   followed by self-practice projects like this one.
 
 3. Testing challenge:
    - Test cases: [docs/test-cases.md](docs/test-cases.md)
