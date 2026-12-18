@@ -50,6 +50,7 @@ TC-22 (Copy) and TC-23 (Download) were not run because of time.
 | **Total** | **28** | **20** | **8** |
 
 All 8 automated failures are real defects in the generator, not problems in the tests.
+For every failed test the framework saved a screenshot automatically in [`screenshots/auto/`](../screenshots/auto/).
 
 ## 6. Bugs found
 

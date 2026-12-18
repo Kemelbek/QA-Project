@@ -40,3 +40,6 @@ testng.xml                    the suite with all test classes
 How to run: in IntelliJ right-click `testng.xml` → Run, or in a terminal `mvn test`.
 
 Some tests fail on purpose: they find the bugs in the generator (see bug-reports).
+
+When a test fails, `BaseTest` saves a screenshot automatically to `screenshots/auto/`
+(file name = test name + its data). The screenshots there are from the last run.

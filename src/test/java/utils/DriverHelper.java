@@ -28,7 +28,10 @@ public class DriverHelper {
                     }
                     driver = new ChromeDriver(options);
             }
-            driver.manage().window().maximize();
+            // in headless mode the size comes from --window-size, so only maximize a real window
+            if (!Boolean.parseBoolean(ConfigReader.readProperty("headless"))) {
+                driver.manage().window().maximize();
+            }
             driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
         }
         return driver;
