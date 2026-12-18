@@ -19,7 +19,7 @@ There is no written requirement, so I expected:
 
 ## Environment
 - Chrome 158 (automated run, headless)
-- Chrome on macOS (manual checks)
+- Chrome on macOS (full suite run in IntelliJ with a visible browser)
 
 ## Test cases
 

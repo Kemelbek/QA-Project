@@ -28,7 +28,7 @@ names for 5 of 12 months.
 
 ## 4. Environment
 - Chrome 158 (automated run, headless)
-- Chrome on macOS (manual checks)
+- Chrome on macOS (full suite run in IntelliJ with a visible browser)
 
 ## 5. Results
 
