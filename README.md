@@ -12,8 +12,12 @@ Tested page: https://codebeautify.org/generate-random-date (only the date genera
 
 3. Testing challenge:
    - Test cases: [docs/test-cases.md](docs/test-cases.md)
-   - Test report: docs/test-report.md (coming)
-   - Bug reports: [bug-reports/](bug-reports/) (coming)
+   - Test report: [docs/test-report.md](docs/test-report.md)
+   - Bug reports:
+     - [BUG-001 Custom format shows wrong month names](bug-reports/BUG-001-custom-format-month-name.md)
+     - [BUG-002 "Year Date Month" format gives the same output as "Year Month Date"](bug-reports/BUG-002-year-date-month-format.md)
+     - [BUG-003 Invalid date shows no error and keeps old dates](bug-reports/BUG-003-invalid-date-no-error.md)
+   - Automated tests: see below
    - Screenshots: [screenshots/](screenshots/)
 
 ## Tools

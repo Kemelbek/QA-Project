@@ -18,7 +18,7 @@ public class FormatTest extends BaseTest {
                 {"MM-DD-YYYY hh:mm:ss", "03-15-2024 10:20:30"},
                 {"Year Month Date hh:mm:ss", "2024 March 15 10:20:30"},
                 {"Month Date Year hh:mm:ss", "March 15 2024 10:20:30"},
-                // TODO (Kemelbek): add the row for "Year Date Month hh:mm:ss" (Bug B)
+                {"Year Date Month hh:mm:ss", "2024 15 March 10:20:30"}  // Bug B: expected to FAIL
         };
     }
 
